@@ -165,12 +165,11 @@ PER_PAGE = {
     ('<h2 class="sec">Bản đồ &amp; chỉ đường đến 2 cửa hàng</h2>', '<h2 class="sec">Map &amp; directions to our two stores</h2>'),
     ('<h3>HEAD Việt Thái Quân 1 – phường Đông Hòa</h3>', '<h3>HEAD Viet Thai Quan 1 – Dong Hoa Ward</h3>'),
     ('<h3>HEAD Việt Thái Quân 2 – phường Bình Trưng</h3>', '<h3>HEAD Viet Thai Quan 2 – Binh Trung Ward</h3>'),
-    ('<span class="badge">Khuyến mãi 01/09 – 31/10/2026</span>', '<span class="badge">Promotion 1 Sep – 31 Oct 2026</span>'),
-    ('<h2 class="sec">Cùng Lên Ga – Quà Bao La</h2>', '<h2 class="sec">“Cùng Lên Ga – Quà Bao La” gift promotion</h2>'),
-    ('<p>Mua Honda Vision, LEAD, Air Blade 125/160 nhận quà tặng 1 triệu đồng; mua Winner R nhận combo quà 3 triệu đồng hoặc gói trả góp lãi suất 0%; mua xe máy điện ICON e: được tặng ngay 2 triệu đồng tiền mặt.</p>',
-     '<p>Buy a Honda Vision, LEAD or Air Blade 125/160 and receive a VND 1 million gift; buy a Winner R and get a VND 3 million gift bundle or 0% interest financing; buy the ICON e: electric scooter and receive VND 2 million cash back.</p>'),
+    ('<span class="badge">Khuyến mại 01/12/2026 – 05/02/2027</span>', '<span class="badge">Promotion 1 Dec 2026 – 5 Feb 2027</span>'),
+    ('<h2 class="sec">Tết cùng Honda – Rinh lộc bao la</h2>', '<h2 class="sec">“Tết cùng Honda – Rinh lộc bao la” Tet promotion</h2>'),
+    ('<p>Mua xe Honda được quay số tại cửa hàng, cơ hội trúng 5.000 xe Wave Alpha và 200 điện thoại iPhone 18 Pro 256GB. Không trúng thưởng vẫn nhận phiếu mua sắm phụ kiện, voucher thẻ điện thoại đến 2,5 triệu đồng, quà tặng công nghệ hoặc gói trả góp lãi suất 0,39% tùy dòng xe.</p>',
+     '<p>Buy a Honda and join the in-store lucky draw for a chance to win one of 5,000 Wave Alpha motorcycles or 200 iPhone 18 Pro 256GB phones. If you do not win, you still receive accessory and phone top-up vouchers worth up to VND 2.5 million, a tech gift or a 0.39% interest instalment plan, depending on the model.</p>'),
     ('<a class="btn btn-red mt-2" href="/khuyen-mai/">Xem chi tiết chương trình khuyến mãi</a>', '<a class="btn btn-red mt-2" href="%s">See promotion details</a>' % GT.format(path="/khuyen-mai/")),
-    ('aria-label="Video khuyến mãi Cùng Lên Ga – Quà Bao La"', 'aria-label="Cùng Lên Ga – Quà Bao La promotion video"'),
     ('<h2 class="sec">Xe bán chạy</h2>', '<h2 class="sec">Best sellers</h2>'),
     ('<p class="sec-sub">Đầy đủ các dòng xe tay ga, xe số, xe côn tay và xe điện Honda mới nhất. Giá lăn bánh và ưu đãi cập nhật tại cửa hàng.</p>',
      '<p class="sec-sub">The full Honda range: scooters, underbone (cub) models, manual-clutch bikes and electric scooters. On-the-road prices and offers are updated in store.</p>'),
@@ -294,7 +293,7 @@ VI_CHARS = re.compile(r"[ăâđêôơưĂÂĐÊÔƠƯ\u0300-\u036f"
                       r"àáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ"
                       r"ÀÁẢÃẠẰẮẲẴẶẦẤẨẪẬÈÉẺẼẸỀẾỂỄỆÌÍỈĨỊÒÓỎÕỌỒỐỔỖỘỜỚỞỠỢÙÚỦŨỤỪỨỬỮỰỲÝỶỸỴ]")
 # Chuỗi tiếng Việt được phép giữ (tên riêng, tên chương trình)
-ALLOWED_VI = ["Cùng Lên Ga – Quà Bao La", "Công ty TNHH Việt Thái Quân", "VIET THAI QUAN CO.,LTD",
+ALLOWED_VI = ["Tết cùng Honda – Rinh lộc bao la", "Công ty TNHH Việt Thái Quân", "VIET THAI QUAN CO.,LTD",
               "Xe Máy HEAD Việt Thái Quân", "Nguyễn Duy Trinh", "Thành phố Hồ Chí Minh", "Tiếng Việt", "Xem trang này bằng tiếng Việt",
               "111+Nguy%E1%BB%85n", "Vi%E1%BB%87t+Th%C3%A1i+Qu%C3%A2n", "%C4%90%C3%B4ng+H%C3%B2a", "B%C3%ACnh+Tr%C6%B0ng"]
 
