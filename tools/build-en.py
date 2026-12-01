@@ -170,6 +170,7 @@ PER_PAGE = {
     ('<p>Mua xe Honda được quay số tại cửa hàng, cơ hội trúng 5.000 xe Wave Alpha và 200 điện thoại iPhone 18 Pro 256GB. Không trúng thưởng vẫn nhận phiếu mua sắm phụ kiện, voucher thẻ điện thoại đến 2,5 triệu đồng, quà tặng công nghệ hoặc gói trả góp lãi suất 0,39% tùy dòng xe.</p>',
      '<p>Buy a Honda and join the in-store lucky draw for a chance to win one of 5,000 Wave Alpha motorcycles or 200 iPhone 18 Pro 256GB phones. If you do not win, you still receive accessory and phone top-up vouchers worth up to VND 2.5 million, a tech gift or a 0.39% interest instalment plan, depending on the model.</p>'),
     ('<a class="btn btn-red mt-2" href="/khuyen-mai/">Xem chi tiết chương trình khuyến mãi</a>', '<a class="btn btn-red mt-2" href="%s">See promotion details</a>' % GT.format(path="/khuyen-mai/")),
+    ('aria-label="Video khuyến mại Tết cùng Honda – Rinh lộc bao la"', 'aria-label="Tết cùng Honda – Rinh lộc bao la promotion video"'),
     ('<h2 class="sec">Xe bán chạy</h2>', '<h2 class="sec">Best sellers</h2>'),
     ('<p class="sec-sub">Đầy đủ các dòng xe tay ga, xe số, xe côn tay và xe điện Honda mới nhất. Giá lăn bánh và ưu đãi cập nhật tại cửa hàng.</p>',
      '<p class="sec-sub">The full Honda range: scooters, underbone (cub) models, manual-clutch bikes and electric scooters. On-the-road prices and offers are updated in store.</p>'),
