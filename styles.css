@@ -227,6 +227,15 @@ video.hero-poster{height:auto;aspect-ratio:16/9;background:#000}
 /* Video gioi thieu chen dau bai viet (ti le goc, khong crop) */
 .video-gioi-thieu{width:100%;height:auto;aspect-ratio:1440/582;border-radius:var(--radius);display:block;background:#000;margin-bottom:8px}
 .chu-thich-video{color:var(--gray);font-size:.85rem;margin-bottom:16px}
+/* Video doc tu cong dong + danh sach moc thoi gian */
+.video-cong-dong{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:22px;align-items:start;margin:6px 0 22px}
+.video-cong-dong video{width:100%;height:auto;aspect-ratio:9/16;border-radius:var(--radius);display:block;background:#000}
+.vcd-diem h3{font-size:1.05rem;margin-bottom:10px}
+.bai-viet .noi-dung .vcd-diem ul{list-style:none;margin:0 0 12px}
+.vcd-diem li{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
+.vcd-diem button{flex:none;min-width:48px;padding:3px 8px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--red);font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}
+.vcd-diem button:hover,.vcd-diem button:focus-visible{background:var(--red);border-color:var(--red);color:#fff}
+@media(max-width:620px){.video-cong-dong{grid-template-columns:1fr}.video-cong-dong video{max-width:320px;margin:0 auto}}
 .bai-meta{color:var(--gray);font-size:.88rem;margin-bottom:18px}
 @media(max-width:860px){
   .bai-viet{grid-template-columns:1fr;gap:18px}

@@ -35,7 +35,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "description": "SH Mode 2027 ra mắt 18/09: màn hình TFT 4,2 inch, Smart Key mới, ABS, Euro 4. Giá từ 60,79 triệu, đặt trước tại HEAD Việt Thái Quân TP.HCM.",
   "image": ["https://headvietthaiquan.vn/sh-mode-2027.jpg","https://headvietthaiquan.vn/sh-mode-2027-trang-xanh.jpg","https://headvietthaiquan.vn/sh-mode-2027-duong-pho.jpg"],
   "datePublished": "2026-09-19",
-  "dateModified": "2026-09-19",
+  "dateModified": "2026-12-04",
   "articleSection": "Tin tức & Sự kiện",
   "inLanguage": "vi",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://headvietthaiquan.vn/tin-tuc/sh-mode-2027-ra-mat/"},
@@ -120,6 +120,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <h2>Động cơ 125cc eSP+ chuẩn Euro 4</h2>
         <p>SH Mode 2027 dùng cụm động cơ 124,8 cm³, 4 van, làm mát bằng chất lỏng, công suất tối đa 8,2 kW tại 8.500 vòng/phút, mô-men xoắn cực đại 11,7 Nm tại 5.000 vòng/phút. Hệ thống phun xăng và xử lý khí thải trên ống xả được cải tiến để đạt Euro 4, theo Honda Việt Nam giảm tới 40% lượng khí thải so với phiên bản trước mà vẫn giữ độ êm và tiết kiệm nhiên liệu quen thuộc của eSP+.</p>
+
+        <h2 id="cong-dong">SH Mode 2027 ngoài phố: góc nhìn từ cộng đồng</h2>
+        <p>Thông số là một chuyện, chạy ngoài đường là chuyện khác. Đoạn video dưới đây do cộng đồng yêu xe ghi lại một ngày dạo trung tâm Sài Gòn cùng chiếc SH Mode 2027 màu xanh: ghé quán cà phê, mua sắm, rồi dừng trước Nhà hát Thành phố. Những nâng cấp nêu ở trên đều xuất hiện trong tình huống dùng xe hằng ngày – bấm vào từng mốc thời gian để xem đúng đoạn đó.</p>
+        <div class="video-cong-dong">
+          <video id="video-cong-dong" controls preload="none" playsinline poster="/sh-mode-2027-cong-dong-poster.jpg" width="720" height="1280" aria-label="Video cộng đồng trải nghiệm Honda SH Mode 2027 màu xanh trên đường phố Sài Gòn"><source src="/sh-mode-2027-cong-dong.mp4" type="video/mp4">Trình duyệt của bạn không hỗ trợ video.</video>
+          <div class="vcd-diem">
+            <h3>Trong video có gì?</h3>
+            <ul>
+              <li><button type="button" data-giay="23">0:23</button><span><strong>Cốp 18,5 lít rộng rãi</strong> – để gọn túi xách và đồ mua sắm dưới yên.</span></li>
+              <li><button type="button" data-giay="32">0:32</button><span><strong>Thiết kế mặt trước sang trọng</strong> – cụm đèn pha LED tròn và viền chrome nhìn cận cảnh.</span></li>
+              <li><button type="button" data-giay="49">0:49</button><span><strong>Cổng sạc USB Type-C</strong> – cắm sạc điện thoại ngay trong hộc đồ trước.</span></li>
+              <li><button type="button" data-giay="57">0:57</button><span><strong>Màn hình TFT hoàn toàn mới</strong> – hiển thị rõ dưới nắng ngoài trời.</span></li>
+              <li><button type="button" data-giay="62">1:02</button><span><strong>Phanh ABS êm ru</strong> – cận cảnh bánh trước khi xe lăn bánh.</span></li>
+              <li><button type="button" data-giay="70">1:10</button><span><strong>Tiêu chuẩn khí thải Euro 4</strong> – động cơ eSP+ sạch hơn khi đi phố.</span></li>
+            </ul>
+            <p class="chu-thich-video">Video trải nghiệm thực tế SH Mode 2027 – "Biểu tượng Mốt Sống" (nguồn: cộng đồng người dùng Honda).</p>
+          </div>
+        </div>
 
         <h2>Bốn phiên bản, giá từ 60,79 triệu đồng</h2>
         <ul>
@@ -238,5 +256,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a class="call" href="tel:+842877726789">☎ Gọi ngay</a>
   <a class="zalo" href="https://zalo.me/0909642049">Chat Zalo</a>
 </div>
+<script>
+(function () {
+  var v = document.getElementById('video-cong-dong');
+  if (!v) return;
+  document.querySelectorAll('.vcd-diem button[data-giay]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = +b.getAttribute('data-giay');
+      function di() { v.currentTime = t; v.play(); }
+      if (v.readyState >= 1) di(); else { v.addEventListener('loadedmetadata', di, { once: true }); v.load(); }
+      v.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
+})();
+</script>
 </body>
 </html>
