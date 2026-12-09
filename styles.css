@@ -191,11 +191,13 @@ a.product:hover{box-shadow:0 6px 24px rgba(0,0,0,.10);transform:translateY(-2px)
 .btn-voucher:hover{background:linear-gradient(90deg,#ffe082,#ffc107)}
 .tag-moi:hover{background:var(--red-dark)}
 
-/* Banner khuyen mai phu het chieu ngang o dau section */
-section.co-banner{padding-top:0}
-.sec-banner{display:block;margin-bottom:36px}
-.sec-banner img{display:block;width:100%;height:auto}
-@media(max-width:760px){.sec-banner{margin-bottom:24px}}
+/* Hai the khuyen mai o dau section (2 cot, dien thoai xep doc) */
+section.co-banner{padding-top:28px}
+.km-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1400px;margin:0 auto 36px;padding:0 20px}
+.km-cards a{display:block;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:box-shadow .2s,transform .2s}
+.km-cards a:hover{box-shadow:0 6px 24px rgba(0,0,0,.10);transform:translateY(-2px)}
+.km-cards img{display:block;width:100%;height:auto}
+@media(max-width:760px){section.co-banner{padding-top:16px}.km-cards{grid-template-columns:1fr;gap:12px;margin-bottom:24px}}
 
 /* Bang anh khach hang chay ngang (trai -> phai, mo dan o hai mep) */
 .marquee{overflow:hidden;padding:4px 0;
