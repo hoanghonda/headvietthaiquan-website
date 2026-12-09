@@ -197,6 +197,15 @@ section.co-banner{padding-top:28px}
 .km-cards a{display:block;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:box-shadow .2s,transform .2s}
 .km-cards a:hover{box-shadow:0 6px 24px rgba(0,0,0,.10);transform:translateY(-2px)}
 .km-cards img{display:block;width:100%;height:auto}
+/* Lop anh cat tu chinh the, dat de dung vi tri goc roi cho chuyen dong (vi tri tinh theo % kich thuoc the 1600x1127) */
+.km-cards a{position:relative}
+.km-cards img.km-fx{position:absolute;pointer-events:none;will-change:transform}
+.km-cards img.km-quay{left:44.625%;top:38.509%;width:11.5625%;animation:km-quay 9s linear infinite}
+.km-cards img.km-wave{left:33.9375%;top:43.301%;width:21.8125%;transform-origin:50% 30%;animation:km-zoom 2.6s ease-in-out infinite alternate}
+.km-cards img.km-iphone{left:49.125%;top:73.292%;width:8.625%;animation:km-zoom 2.6s ease-in-out -1.3s infinite alternate}
+@keyframes km-quay{to{transform:rotate(360deg)}}
+@keyframes km-zoom{from{transform:scale(1)}to{transform:scale(1.07)}}
+@media(prefers-reduced-motion:reduce){.km-cards img.km-fx{animation:none}}
 @media(max-width:760px){section.co-banner{padding-top:16px}.km-cards{grid-template-columns:1fr;gap:12px;margin-bottom:24px}}
 
 /* Bang anh khach hang chay ngang (trai -> phai, mo dan o hai mep) */
