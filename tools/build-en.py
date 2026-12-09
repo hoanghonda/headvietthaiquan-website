@@ -134,6 +134,7 @@ PER_PAGE = {
     ('{"@type": "MotorcycleDealer", "name": "HEAD Việt Thái Quân 1", "url": "https://headvietthaiquan.vn/head-viet-thai-quan-1/"}', '{"@type": "MotorcycleDealer", "name": "HEAD Viet Thai Quan 1", "url": "https://headvietthaiquan.vn/en/head-viet-thai-quan-1/"}'),
     ('{"@type": "MotorcycleDealer", "name": "HEAD Việt Thái Quân 2", "url": "https://headvietthaiquan.vn/head-viet-thai-quan-2/"}', '{"@type": "MotorcycleDealer", "name": "HEAD Viet Thai Quan 2", "url": "https://headvietthaiquan.vn/en/head-viet-thai-quan-2/"}'),
     ('<span>Phục vụ bà con từ 2004</span>', '<span>Serving the community since 2004</span>'),
+    ('alt="Khuyến mãi Tết cùng Honda – Rinh lộc bao la, từ 01/12/2026 đến 05/02/2027"', 'alt="Tết cùng Honda – Rinh lộc bao la promotion, 1 Dec 2026 – 5 Feb 2027"'),
     ('<h2 class="sec">Vì sao chọn HEAD Việt Thái Quân?</h2>', '<h2 class="sec">Why choose HEAD Viet Thai Quan?</h2>'),
     ('<p class="sec-sub">Hàng nghìn khách hàng đã chọn và nhận xe tại cửa hàng — cảm ơn quý khách đã tin tưởng HEAD Việt Thái Quân.</p>',
      '<p class="sec-sub">Thousands of customers have chosen and collected their bikes at our stores — thank you for trusting HEAD Viet Thai Quan.</p>'),

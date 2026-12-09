@@ -191,6 +191,12 @@ a.product:hover{box-shadow:0 6px 24px rgba(0,0,0,.10);transform:translateY(-2px)
 .btn-voucher:hover{background:linear-gradient(90deg,#ffe082,#ffc107)}
 .tag-moi:hover{background:var(--red-dark)}
 
+/* Banner khuyen mai phu het chieu ngang o dau section */
+section.co-banner{padding-top:0}
+.sec-banner{display:block;margin-bottom:36px}
+.sec-banner img{display:block;width:100%;height:auto}
+@media(max-width:760px){.sec-banner{margin-bottom:24px}}
+
 /* Bang anh khach hang chay ngang (trai -> phai, mo dan o hai mep) */
 .marquee{overflow:hidden;padding:4px 0;
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
