@@ -48,6 +48,7 @@ COMMON = [
     ('<a href="/">Trang chủ</a>', '<a href="/en/">Home</a>'),
     ('<a href="/xe-may/">Xe máy</a>', '<a href="%s">Motorcycles</a>' % GT.format(path="/xe-may/")),
     ('<a href="/xe-dien/">Xe điện</a>', '<a href="/en/honda-electric-scooters/">Electric</a>'),
+    ('<a href="/xe-da-qua-su-dung/">Xe cũ</a>', '<a href="%s">Used</a>' % GT.format(path="/xe-da-qua-su-dung/")),
     ('<a href="/dich-vu/">Dịch vụ</a>', '<a href="%s">Services</a>' % GT.format(path="/dich-vu/")),
     ('<a href="/khuyen-mai/">Khuyến mãi</a>', '<a href="%s">Promotions</a>' % GT.format(path="/khuyen-mai/")),
     ('<a href="/head-viet-thai-quan-1/" class="active">CN Bình Dương cũ</a>', '<a href="/en/head-viet-thai-quan-1/" class="active">Binh Duong Branch</a>'),
