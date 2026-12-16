@@ -402,3 +402,30 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 .card-cn p{line-height:1.7;margin-bottom:20px}
 .card-cn p a{white-space:nowrap}
 .card-cn .btn{margin-top:auto;align-self:flex-start;min-width:180px;text-align:center}
+
+/* Xe da qua su dung (/xe-da-qua-su-dung/) - bo cuc toi gian */
+.xcu{padding:56px 0 64px}
+.xcu-head{max-width:640px;margin-bottom:40px}
+.xcu-head h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin-bottom:10px}
+.xcu-head p{color:var(--gray)}
+.xcu-xe{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:start;padding-top:40px;border-top:1px solid var(--line)}
+.xcu-anh img{width:100%;object-fit:cover;border-radius:var(--radius);background:var(--bg-soft)}
+.xcu-anh-chinh img{aspect-ratio:4/3}
+.xcu-anh-phu{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.xcu-anh-phu img{aspect-ratio:1}
+.xcu-anh-phu span{display:block;margin-top:6px;font-size:.8rem;color:var(--gray)}
+.xcu-ngay{font-size:.82rem;color:var(--gray);margin-bottom:6px}
+.xcu-tt h2{font-size:1.6rem;line-height:1.25}
+.xcu-gia{font-size:2rem;font-weight:800;color:var(--red);margin-top:14px;line-height:1.2}
+.xcu-gia-ghi{font-size:.9rem;color:var(--gray);margin-top:6px}
+.xcu-ds{margin-top:24px;border-top:1px solid var(--line)}
+.xcu-ds div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.xcu-ds dt{color:var(--gray);flex:none}
+.xcu-ds dd{font-weight:600;text-align:right}
+.xcu-con{color:#1b7a34}
+.xcu-con::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;margin-right:7px;vertical-align:1px}
+.xcu-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.xcu-btn-vien{border:1px solid var(--ink);color:var(--ink)}
+.xcu-btn-vien:hover{background:var(--ink);color:#fff}
+.xcu-chan{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:.9rem;color:var(--gray)}
+@media(max-width:820px){.xcu{padding:32px 0 40px}.xcu-head{margin-bottom:28px}.xcu-xe{grid-template-columns:1fr;gap:28px;padding-top:28px}}
