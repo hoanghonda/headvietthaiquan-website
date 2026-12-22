@@ -180,6 +180,7 @@ PER_PAGE = {
     ('alt="Honda SH 2027 tại HEAD Việt Thái Quân"', 'alt="Honda SH 2027 at HEAD Viet Thai Quan"'),
     ('<span class="price">Từ 105 triệu</span>', '<span class="price">From VND 105 million</span>'),
     ('<a class="product" href="/xe-may/sh2027/">', '<a class="product" href="%s">' % GT.format(path="/xe-may/sh2027/")),
+    ('alt="Tiêu chuẩn khí thải Euro 4"', 'alt="Euro 4 emission standard"'),
     ('<span class="tag-moi">Xe mới</span>', '<span class="tag-moi">New model</span>'),
     ('alt="Honda Vision tại HEAD Việt Thái Quân"', 'alt="Honda Vision at HEAD Viet Thai Quan"'),
     ('alt="Honda LEAD 125 tại HEAD Việt Thái Quân"', 'alt="Honda LEAD 125 at HEAD Viet Thai Quan"'),
