@@ -57,6 +57,7 @@ STATIC_PAGES = [
     ("/en/head-viet-thai-quan-1/", "2026-09-11", "0.7"),
     ("/en/head-viet-thai-quan-2/", "2026-09-11", "0.7"),
     ("/en/honda-icon-e/", "2026-10-20", "0.6"),
+    ("/en/honda-cuv-e/", "2026-12-26", "0.6"),
 ]
 
 THUMB_DIR = ROOT / "thumbs"   # ảnh thẻ tin 640x400, sinh tự động từ ảnh của bài
