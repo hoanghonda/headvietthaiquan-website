@@ -514,3 +514,22 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
   .grid-xe .tem-euro4{top:200px}
 }
 @media(max-width:860px){.grid-xe>:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* CUV e:: dai den LED va chu HONDA sang len tren anh xe */
+.cuv-den{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;visibility:hidden}
+.cuv-den.sang{visibility:visible}
+.cuv-kinh{fill:#0a0f1a;opacity:.62}
+.cuv-toa{fill:#8fc4ff;opacity:.85}
+.cuv-vien{fill:#d9ecff}
+.cuv-loi{fill:#fff}
+.cuv-chu{fill:#fff;font:700 7.4px Rockwell,Georgia,serif}
+.cuv-quet{transform-box:fill-box;transform-origin:100% 50%}
+.cuv-den.sang .cuv-kinh{animation:cuv-kinh .5s .25s both}
+.cuv-den.sang .cuv-quet{animation:cuv-quet .9s .5s cubic-bezier(.3,.7,.2,1) both}
+.cuv-den.sang .cuv-chu{animation:cuv-hien .4s 1.2s both}
+.cuv-den.sang .cuv-toa{animation:cuv-toa 1.4s 1.3s ease-in-out 2}
+@keyframes cuv-kinh{from{opacity:0}}
+@keyframes cuv-hien{from{opacity:0}}
+@keyframes cuv-quet{from{transform:scaleX(0)}}
+@keyframes cuv-toa{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.cuv-den *{animation:none!important}}

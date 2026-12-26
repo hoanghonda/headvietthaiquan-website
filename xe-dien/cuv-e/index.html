@@ -183,6 +183,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="s350-anh">
         <img src="/cuv-e-trang.webp" alt="Xe máy điện Honda CUV e: màu Trắng Ngọc Trai" width="1346" height="1010" class="on" fetchpriority="high" decoding="async">
         <img src="/cuv-e-den.webp" alt="Xe máy điện Honda CUV e: màu Đen Nhám" width="1346" height="1010" aria-hidden="true" decoding="async">
+        <svg class="cuv-den" viewBox="0 0 1346 1010" aria-hidden="true" focusable="false">
+          <defs>
+            <filter id="cuv-toa" x="850" y="380" width="310" height="170" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="9"/></filter>
+            <filter id="cuv-vien" x="850" y="380" width="310" height="170" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="2.4"/></filter>
+            <clipPath id="cuv-quet"><rect class="cuv-quet" x="850" y="380" width="310" height="170"/></clipPath>
+            <g id="cuv-dai">
+              <path d="M898 425C930 427 958 431 984 437C1002 440 1030 441.5 1108 441L1114 451C1070 453 1034 452 1010 450C985 445 960 439 904 431.5Z"/>
+              <path d="M908 445.5C930 448 940 451 955 460C975 467 990 474 1003 480C1012 479 1024 473.5 1038 473H1109L1105 483H1038C1024 484 1012 492 1003 494C985 487 960 473 911 451.5Z"/>
+            </g>
+          </defs>
+          <path class="cuv-kinh" d="M889 420L960 430C990 436 1020 440 1106 440L1115.5 453C1108 472 1102 490 1098 516C1088 507 1050 509 1021 517L1012 502L1005 498L906 450Z"/>
+          <g clip-path="url(#cuv-quet)">
+            <use class="cuv-toa" href="#cuv-dai" filter="url(#cuv-toa)"/>
+            <use class="cuv-vien" href="#cuv-dai" filter="url(#cuv-vien)"/>
+            <use class="cuv-loi" href="#cuv-dai"/>
+          </g>
+          <text class="cuv-chu" x="1066" y="467.3" textLength="28" lengthAdjust="spacingAndGlyphs">HONDA</text>
+        </svg>
       </div>
       <div class="s350-chon">
         <h1>Xe máy điện <span style="white-space:nowrap">Honda CUV e:</span></h1>
@@ -532,6 +550,22 @@ var TEN_XE = 'Honda CUV e:';
   window.addEventListener('pageshow', function () {
     nut.forEach(function (r, i) { if (r.checked) chon(i, false); });
   });
+})();
+</script>
+
+<script>
+/* Dải đèn LED CUV e: sáng lên khi mở trang và mỗi lần đổi màu */
+(function () {
+  var den = document.querySelector('.cuv-den');
+  var anh = document.querySelector('.s350-anh img.on');
+  function bat() {
+    den.classList.remove('sang');
+    den.getBoundingClientRect();               // chạy lại hiệu ứng từ đầu
+    den.classList.add('sang');
+  }
+  if (anh.complete) bat(); else anh.addEventListener('load', bat);
+  document.querySelectorAll('.s350-chon input[name=mau]').forEach(function (r) { r.addEventListener('change', bat); });
+  document.querySelectorAll('[data-mau]').forEach(function (a) { a.addEventListener('click', bat); });
 })();
 </script>
 </body>
