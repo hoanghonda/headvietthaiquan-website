@@ -494,13 +494,14 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
   .vs-tien-ich{grid-template-columns:minmax(0,1fr)}
 }
 
-/* Trang SH 2027: nut chuyen dong may 160i / 125i va loai phanh */
+/* Trang SH 2027: nut chuyen dong may 160i / 125i */
 .s350-chon .s350-dong{display:grid;grid-template-columns:1fr 1fr;padding:4px;margin-bottom:16px;border-radius:999px;background:#e9e9e9}
 .s350-dong label{position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;font-weight:700;cursor:pointer}
 .s350-dong input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .s350-dong label:has(:checked){background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.18)}
 .s350-dong label:has(:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
-.s350-pb[hidden]{display:none}
+.s350-dong~fieldset .s350-pb-ten{flex-wrap:nowrap}
+.s350-pb-ten strong span,.s350-pb-ten strong+span{white-space:nowrap}
 .s350-h3{font-size:1.2rem;margin:0 0 14px}
 .s350-bang+.s350-h3{margin-top:36px}
 .vs-bang-2 table.hours{min-width:0}

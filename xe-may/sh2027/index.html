@@ -131,36 +131,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <label><input type="radio" name="dong" value="SH 160i" checked>SH 160i</label>
           <label><input type="radio" name="dong" value="SH 125i">SH 125i</label>
         </fieldset>
-        <fieldset class="s350-dong">
-          <legend class="s350-an">Chọn loại phanh</legend>
-          <label><input type="radio" name="phanh" value="ABS" checked>Phanh ABS 2 kênh</label>
-          <label><input type="radio" name="phanh" value="CBS">Phanh CBS</label>
-        </fieldset>
         <fieldset>
           <legend class="s350-an">Chọn phiên bản và màu xe</legend>
         <div class="s350-nhom" data-dong="SH 160i">
-        <div class="s350-pb" data-phanh="ABS">
+        <div class="s350-pb">
           <p class="s350-pb-ten"><strong>Phiên bản Thể Thao</strong><span>104.490.000 đ</span></p>
           <div class="s350-mau">
             <label><input type="radio" name="mau" value="0" checked><i style="--c:#111"></i>Đen Aura Black</label>
             <label><input type="radio" name="mau" value="1"><i style="--c:#a9bab6"></i>Xám Đen Đỏ</label>
           </div>
         </div>
-        <div class="s350-pb" data-phanh="ABS">
+        <div class="s350-pb">
           <p class="s350-pb-ten"><strong>Phiên bản Đặc Biệt</strong><span>103.990.000 đ</span></p>
           <div class="s350-mau">
             <label><input type="radio" name="mau" value="2"><i style="--c:#4d5966"></i>Xám Đen</label>
           </div>
         </div>
-        <div class="s350-pb" data-phanh="ABS">
+        <div class="s350-pb">
           <p class="s350-pb-ten"><strong>Phiên bản Cao Cấp</strong><span>102.790.000 đ</span></p>
           <div class="s350-mau">
             <label><input type="radio" name="mau" value="3"><i style="--c:#a3091c"></i>Đỏ Đen</label>
             <label><input type="radio" name="mau" value="4"><i style="--c:#e6e6d8"></i>Trắng Đen</label>
           </div>
         </div>
-        <div class="s350-pb" data-phanh="CBS" hidden>
-          <p class="s350-pb-ten"><strong>Phiên bản Tiêu Chuẩn</strong><span>95.290.000 đ</span></p>
+        <div class="s350-pb">
+          <p class="s350-pb-ten"><strong>Phiên bản Tiêu Chuẩn - <span>phanh CBS</span></strong><span>95.290.000 đ</span></p>
           <div class="s350-mau">
             <label><input type="radio" name="mau" value="5"><i style="--c:#111"></i>Đen</label>
             <label><input type="radio" name="mau" value="6"><i style="--c:#fff"></i>Trắng Đen</label>
@@ -168,27 +163,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         </div>
         <div class="s350-nhom" data-dong="SH 125i" hidden>
-        <div class="s350-pb" data-phanh="ABS">
+        <div class="s350-pb">
           <p class="s350-pb-ten"><strong>Phiên bản Thể Thao</strong><span>85.702.909 đ</span></p>
           <div class="s350-mau">
             <label><input type="radio" name="mau" value="7"><i style="--c:#111"></i>Đen Aura Black</label>
             <label><input type="radio" name="mau" value="8"><i style="--c:#a9bab6"></i>Xám Đen Đỏ</label>
           </div>
         </div>
-        <div class="s350-pb" data-phanh="ABS">
+        <div class="s350-pb">
           <p class="s350-pb-ten"><strong>Phiên bản Đặc Biệt</strong><span>85.212.000 đ</span></p>
           <div class="s350-mau">
             <label><input type="radio" name="mau" value="9"><i style="--c:#4d5966"></i>Xám Đen</label>
           </div>
         </div>
-        <div class="s350-pb" data-phanh="ABS">
+        <div class="s350-pb">
           <p class="s350-pb-ten"><strong>Phiên bản Cao Cấp</strong><span>84.033.818 đ</span></p>
           <div class="s350-mau">
             <label><input type="radio" name="mau" value="10"><i style="--c:#e6e6d8"></i>Trắng Đen</label>
           </div>
         </div>
-        <div class="s350-pb" data-phanh="CBS" hidden>
-          <p class="s350-pb-ten"><strong>Phiên bản Tiêu Chuẩn</strong><span>76.670.182 đ</span></p>
+        <div class="s350-pb">
+          <p class="s350-pb-ten"><strong>Phiên bản Tiêu Chuẩn - <span>phanh CBS</span></strong><span>76.670.182 đ</span></p>
           <div class="s350-mau">
             <label><input type="radio" name="mau" value="11"><i style="--c:#111"></i>Đen</label>
             <label><input type="radio" name="mau" value="12"><i style="--c:#a3091c"></i>Đỏ Đen</label>
@@ -547,12 +542,11 @@ var TEN_XE = 'Honda SH 2027';
 })();
 </script>
 <script>
-/* Chọn dòng máy + loại phanh + màu: đổi ảnh xe và điền sẵn phiên bản - màu vào form đăng ký */
+/* Chọn dòng máy + màu: đổi ảnh xe và điền sẵn phiên bản - màu vào form đăng ký */
 (function () {
   var anh = document.querySelectorAll('.s350-anh img:not(.s350-tem)');
   var nut = document.querySelectorAll('.s350-chon input[name=mau]');
   var dong = document.querySelectorAll('.s350-chon input[name=dong]');
-  var phanh = document.querySelectorAll('.s350-chon input[name=phanh]');
   var nhom = document.querySelectorAll('.s350-nhom');
   var pb = document.getElementById('phien-ban');
   var doc = document.getElementById('s350-dang-xem');
@@ -562,9 +556,6 @@ var TEN_XE = 'Honda SH 2027';
     var ten = nut[n].closest('.s350-nhom').dataset.dong;
     nhom.forEach(function (g) { g.hidden = g.dataset.dong !== ten; });
     dong.forEach(function (d) { d.checked = d.value === ten; });
-    var loai = nut[n].closest('.s350-pb').dataset.phanh;
-    phanh.forEach(function (p) { p.checked = p.value === loai; });
-    document.querySelectorAll('.s350-pb').forEach(function (b) { b.hidden = b.dataset.phanh !== loai; });
     tai(anh[n]);
     anh.forEach(function (a, i) {
       a.classList.toggle('on', i === n);
@@ -575,23 +566,21 @@ var TEN_XE = 'Honda SH 2027';
     if (bao) doc.textContent = 'Đang xem: ' + pb.value;
   }
   nut.forEach(function (r, i) { r.addEventListener('change', function () { chon(i, true); }); });
-  // Đổi dòng máy / loại phanh: giữ phiên bản - màu đang xem nếu có, rồi tới cùng màu, không thì màu đầu tiên
+  // Đổi dòng máy: giữ phiên bản - màu đang xem nếu có, rồi tới cùng phiên bản, không thì màu đầu tiên
   function chuyen() {
     var d = document.querySelector('input[name=dong]:checked').value;
-    var p = document.querySelector('input[name=phanh]:checked').value;
     var cu = pb.options[Array.prototype.findIndex.call(nut, function (r) { return r.checked; })].text.slice(8);
     var tot = -1, diem = -1;
     nut.forEach(function (r, i) {
-      if (r.closest('.s350-nhom').dataset.dong !== d || r.closest('.s350-pb').dataset.phanh !== p) return;
+      if (r.closest('.s350-nhom').dataset.dong !== d) return;
       var t = pb.options[i].text.slice(8);
-      var k = t === cu ? 2 : t.split(' – ')[1] === cu.split(' – ')[1] ? 1 : 0;
+      var k = t === cu ? 2 : t.split(' – ')[0] === cu.split(' – ')[0] ? 1 : 0;
       if (k > diem) { diem = k; tot = i; }
     });
     taiNhom(d);
     chon(tot, true);
   }
   dong.forEach(function (r) { r.addEventListener('change', chuyen); });
-  phanh.forEach(function (r) { r.addEventListener('change', chuyen); });
   document.querySelectorAll('[data-mau]').forEach(function (a) {
     a.addEventListener('click', function () { chon(+a.dataset.mau, false); });
   });
