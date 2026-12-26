@@ -38,17 +38,18 @@ ICON_MAC_DINH = {}  # tạm tắt icon mặc định cho tới khi có bộ icon
 
 # Các trang cố định trong sitemap (ngoài bài viết & chuyên mục, được sinh tự động).
 STATIC_PAGES = [
-    ("/", "2026-12-01", "1.0"),
+    ("/", "2026-12-26", "1.0"),
     ("/head-viet-thai-quan-1/", "2026-09-01", "0.9"),
     ("/head-viet-thai-quan-2/", "2026-09-01", "0.9"),
-    ("/xe-may/", "2026-09-01", "0.8"),
+    ("/xe-may/", "2026-12-26", "0.8"),
+    ("/xe-may/sh350i-2027/", "2026-12-26", "0.9"),
     ("/xe-may/vario125/", "2026-09-01", "0.8"),
     ("/xe-dien/icon-e/", "2026-10-20", "0.8"),
     ("/xe-dien/", "2026-10-20", "0.8"),
     ("/dich-vu/", "2026-09-01", "0.8"),
     ("/khuyen-mai/", "2026-12-01", "0.9"),
     ("/xe-da-qua-su-dung/", "2026-12-16", "0.8"),
-    ("/en/", "2026-12-01", "0.8"),
+    ("/en/", "2026-12-26", "0.8"),
     ("/en/head-viet-thai-quan-1/", "2026-09-11", "0.7"),
     ("/en/head-viet-thai-quan-2/", "2026-09-11", "0.7"),
     ("/en/honda-icon-e/", "2026-10-20", "0.6"),
