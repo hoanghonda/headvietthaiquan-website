@@ -503,6 +503,7 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 .s350-dong~fieldset .s350-pb-ten{flex-wrap:nowrap}
 .s350-pb-ten strong span,.s350-pb-ten strong+span{white-space:nowrap}
 .s350-h3{font-size:1.2rem;margin:0 0 14px}
+.s350-bang-2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:800px}
 .s350-bang+.s350-h3{margin-top:36px}
 .vs-bang-2 table.hours{min-width:0}
 
