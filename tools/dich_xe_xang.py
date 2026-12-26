@@ -240,7 +240,7 @@ CAU = {
     "Phiên bản &amp; màu</label>": "Edition &amp; colour</label>",
     "<option>Trả thẳng</option>": "<option>Pay in full</option>",
     "<strong>Xe điện</strong>": "<strong>Electric scooters</strong>",
-    '<span class="cat">Xe số</span>': '<span class="cat">Underbone</span>',
+    '<span class="cat">Underbone motorcycles</span>': '<span class="cat">Underbone</span>',
     '<a href="/xe-may/" class="active">Xe máy</a>': '<a href="/xe-may/" class="active">Motorcycles</a>',
     '"name": "Trang chủ", "item": "https://headvietthaiquan.vn/"': '"name": "Home", "item": "https://headvietthaiquan.vn/en/"',
     "Bốn phiên bản với tám lựa chọn màu.": "Four editions and eight colour choices.",
