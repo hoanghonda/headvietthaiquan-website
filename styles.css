@@ -467,13 +467,18 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 .s350-bang .gia{color:var(--red);font-weight:700;font-variant-numeric:tabular-nums}
 .s350-bang a{margin-top:6px;padding:6px 0;color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .s350-bang a:hover{color:var(--red)}
-.s350-euro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px;align-items:center}
-.s350-euro>img{mix-blend-mode:multiply}
-.s350-euro div img{width:150px;margin-top:18px}
+.s350-euro{position:relative;width:min(1400px,100% - 40px);margin:0 auto;border-radius:var(--radius);overflow:hidden}
+.s350-euro-anh{width:100%}
+.s350-euro-chu{position:absolute;inset:0;padding:clamp(24px,3.4vw,48px);color:#fff;background:linear-gradient(115deg,rgba(20,8,4,.82) 0%,rgba(20,8,4,.55) 28%,rgba(20,8,4,0) 50%)}
+.s350-euro-chu p{max-width:min(390px,38vw)}
+.s350-euro-chu img{width:130px;margin-top:14px}
 @media(max-width:860px){
   .s350-hero{padding:16px 0 32px}
-  .s350-luoi,.s350-euro{grid-template-columns:minmax(0,1fr);gap:20px}
+  .s350-luoi{grid-template-columns:minmax(0,1fr);gap:20px}
   .s350-bang{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+  .s350-euro{width:100%;border-radius:0}
+  .s350-euro-chu{position:static;padding:20px 20px 0;color:var(--ink);background:none}
+  .s350-euro-chu p{max-width:none}
   .s350-anh .s350-tem{width:76px}
   .s350-nut .btn{flex:1 1 auto;text-align:center}
 }
