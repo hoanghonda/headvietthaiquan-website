@@ -11,6 +11,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.6}
 img{max-width:100%;height:auto;display:block}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 a{color:inherit;text-decoration:none}
 .container{max-width:1100px;margin:0 auto;padding:0 20px}
 
@@ -506,6 +507,27 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 .s350-bang-2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:800px}
 .s350-bang+.s350-h3{margin-top:36px}
 .vs-bang-2 table.hours{min-width:0}
+
+/* Bang tren dien thoai: khong keo ngang, ten thong so nam tren, gia tri cac phien ban chia deu ben duoi */
+@media(max-width:760px){
+  .vs-bang{overflow:visible}
+  .vs-bang table.hours{display:block;min-width:0;margin:0;font-size:.9rem;line-height:1.45;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .vs-bang thead,.vs-bang tbody{display:block}
+  .vs-bang tr{display:flex;flex-wrap:wrap}
+  .vs-bang tbody tr{border-top:1px solid var(--line)}
+  .vs-bang table>tbody:first-child>tr:first-child{border-top:0}
+  .vs-bang table.hours th,.vs-bang table.hours td{border:0;flex:1 1 0;min-width:0;padding:10px 8px 10px 12px;overflow-wrap:break-word}
+  .vs-bang thead tr>:first-child{display:none}
+  .vs-bang thead th{font-size:.86rem}
+  .vs-bang table.hours tbody th{flex:0 0 100%;padding:9px 12px 0;background:none;font-size:.8rem;font-weight:600;color:var(--gray)}
+  .vs-bang table.hours tbody th+td:not(:last-child),.vs-bang table.hours tbody td+td{padding-top:3px}
+  .vs-bang table.hours tbody th:has(+td:last-child){flex:0 0 42%;padding:10px 8px 10px 12px;font-size:.86rem}
+  .vs-xep thead{display:none}
+  .vs-bang.vs-xep table.hours tbody th{padding-top:12px;font-size:1rem;color:var(--ink)}
+  .vs-bang.vs-xep table.hours tbody td{flex:0 0 100%;display:grid;grid-template-columns:38% minmax(0,1fr);gap:8px;padding:6px 12px}
+  .vs-bang.vs-xep table.hours tbody td:last-child{padding-bottom:12px}
+  .vs-xep td::before{content:attr(data-nhan);color:var(--gray);font-size:.86rem}
+}
 
 /* Trang chu: hai muc Xe xang / Xe dien, 3 xe mot hang */
 @media(min-width:861px){
