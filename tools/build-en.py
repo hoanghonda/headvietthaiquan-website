@@ -13,6 +13,9 @@ qua Google Translate (headvietthaiquan-vn.translate.goog).
 import re, sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import dich_xe_xang
+
 ROOT = Path(__file__).resolve().parent.parent
 DOMAIN = "https://headvietthaiquan.vn"
 GT = "https://headvietthaiquan-vn.translate.goog{path}?_x_tr_sl=vi&amp;_x_tr_tl=en&amp;_x_tr_hl=en&amp;_x_tr_pto=wapp"
@@ -37,6 +40,12 @@ VI_PATH = {"index.html": "/", "head-viet-thai-quan-1/index.html": "/head-viet-th
            "head-viet-thai-quan-2/index.html": "/head-viet-thai-quan-2/",
            "xe-dien/index.html": "/xe-dien/", "xe-dien/cuv-e/index.html": "/xe-dien/cuv-e/",
            "xe-dien/uc3/index.html": "/xe-dien/uc3/"}
+
+# Trang xe xăng: bảng dịch nằm ở tools/dich_xe_xang.py
+for _vi, _slug in dich_xe_xang.TRANG.items():
+    PAGES[_vi] = "en/%s/index.html" % _slug
+    EN_PATH[_vi] = "/en/%s/" % _slug
+    VI_PATH[_vi] = "/" + _vi[:-len("index.html")]
 
 GLOBE = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm7.9 9h-3.1a15.6 '
          '15.6 0 0 0-1.4-6A8 8 0 0 1 19.9 11ZM12 4c1.1 1.4 2.2 4 2.5 7h-5C9.8 8 10.9 5.4 12 4ZM4.1 13h3.1c.1 2.2.6 4.3 1.4 '
@@ -707,13 +716,24 @@ def build(vi_file):
                  '<h2 class="sec">Latest news</h2>\n    <p class="sec-sub">New Honda models, riding and maintenance tips, and community activities from our stores. Our news is published in Vietnamese; open it with automatic English translation.</p>\n'
                  '    <div class="mt-2"><a class="btn btn-red" href="%s">Read our news in English</a></div>' % GT.format(path="/tin-tuc/"),
                  out, flags=re.S)
-    for old, new in PER_PAGE[vi_file] + COMMON:   # riêng trước, chung sau (chuỗi dài trước)
+    xang = vi_file in dich_xe_xang.TRANG
+    if xang:
+        out = dich_xe_xang.dich(out, vi_file)
+    rieng = [] if xang else PER_PAGE[vi_file]
+    for old, new in rieng + (LANDING_DIEN if xang else []) + COMMON:   # riêng trước, chung sau (chuỗi dài trước)
         if old not in out:
             # Chuỗi chung có thể không có ở mọi trang; chuỗi riêng thì bắt buộc
-            if (old, new) in PER_PAGE[vi_file]:
+            if (old, new) in rieng:
                 errors.append(f"không tìm thấy: {old[:80]}")
             continue
         out = out.replace(old, new)
+    for f, vp in VI_PATH.items():
+        out = out.replace('href="%s"' % GT.format(path=vp), 'href="%s"' % EN_PATH[f])
+        if vp != "/":
+            out = out.replace('href="%s"' % vp, 'href="%s"' % EN_PATH[f])
+    # link nội bộ còn lại (tin tức, dịch vụ...) chưa có bản tiếng Anh: mở qua Google Translate
+    out = re.sub(r'href="(/(?:xe-may|tin-tuc|dich-vu|khuyen-mai|xe-da-qua-su-dung)/[^"#]*)(#[^"]*)?"',
+                 lambda m: 'href="%s"' % GT.format(path=m[1]), out)
     vi_path, en_path = VI_PATH[vi_file], EN_PATH[vi_file]
     # canonical + hreflang (bỏ hreflang có sẵn ở trang tiếng Việt để không bị lặp)
     out = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', '', out)
