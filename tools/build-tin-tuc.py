@@ -67,6 +67,19 @@ STATIC_PAGES = [
     ("/en/honda-icon-e/", "2026-10-20", "0.6"),
     ("/en/honda-cuv-e/", "2026-12-26", "0.6"),
     ("/en/honda-uc3/", "2026-12-26", "0.6"),
+    ("/en/honda-motorcycles/", "2026-12-27", "0.6"),
+    ("/en/honda-sh350i-2027/", "2026-12-27", "0.6"),
+    ("/en/honda-sh-2027/", "2026-12-27", "0.6"),
+    ("/en/honda-sh-mode-2027/", "2026-12-27", "0.6"),
+    ("/en/honda-vision/", "2026-12-27", "0.6"),
+    ("/en/honda-lead-125/", "2026-12-27", "0.6"),
+    ("/en/honda-air-blade/", "2026-12-27", "0.6"),
+    ("/en/honda-vario-125/", "2026-12-27", "0.6"),
+    ("/en/honda-wave-alpha-110/", "2026-12-27", "0.6"),
+    ("/en/honda-wave-rsx/", "2026-12-27", "0.6"),
+    ("/en/honda-future-125/", "2026-12-27", "0.6"),
+    ("/en/honda-super-cub-125/", "2026-12-27", "0.6"),
+    ("/en/honda-winner-r/", "2026-12-27", "0.6"),
 ]
 
 THUMB_DIR = ROOT / "thumbs"   # ảnh thẻ tin 640x400, sinh tự động từ ảnh của bài
