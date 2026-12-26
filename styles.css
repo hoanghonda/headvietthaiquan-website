@@ -505,3 +505,11 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 .s350-h3{font-size:1.2rem;margin:0 0 14px}
 .s350-bang+.s350-h3{margin-top:36px}
 .vs-bang-2 table.hours{min-width:0}
+
+/* Trang chu: hai muc Xe xang / Xe dien, 3 xe mot hang */
+@media(min-width:861px){
+  .grid-xe{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .grid-xe .ph{height:220px}
+  .grid-xe .tem-euro4{top:200px}
+}
+@media(max-width:860px){.grid-xe>:last-child:nth-child(odd){grid-column:1/-1}}
