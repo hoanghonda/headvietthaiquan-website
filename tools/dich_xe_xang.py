@@ -145,7 +145,6 @@ NUT = {
     "Bảng giá xe máy Honda tại HEAD Việt Thái Quân": "Honda motorcycle prices at HEAD Viet Thai Quan",
     "Bảng giá xe máy Honda 2026 | HEAD Việt Thái Quân": "Honda Motorcycle Prices 2026 | HEAD Viet Thai Quan",
     "Tìm xe máy điện Honda ICON e:? Xem mục": "Looking for the Honda ICON e: electric scooter? See",
-    "Xe điện": "Electric scooters",
     "Giá hiển thị là giá tham khảo, chưa gồm chi phí đăng ký, biển số, bảo hiểm. Liên hệ cửa hàng để nhận":
         "Prices shown are for reference and exclude registration, number plate and insurance. Contact us for",
     "báo giá lăn bánh chính xác": "an exact on-the-road quote",
@@ -240,6 +239,8 @@ CAU = {
     "Tiêu chuẩn khí thải Euro 4": "Euro 4 emissions standard",
     "Phiên bản &amp; màu</label>": "Edition &amp; colour</label>",
     "<option>Trả thẳng</option>": "<option>Pay in full</option>",
+    "<strong>Xe điện</strong>": "<strong>Electric scooters</strong>",
+    '<span class="cat">Xe số</span>': '<span class="cat">Underbone</span>',
     '<a href="/xe-may/" class="active">Xe máy</a>': '<a href="/xe-may/" class="active">Motorcycles</a>',
     '"name": "Trang chủ", "item": "https://headvietthaiquan.vn/"': '"name": "Home", "item": "https://headvietthaiquan.vn/en/"',
     "Bốn phiên bản với tám lựa chọn màu.": "Four editions and eight colour choices.",
