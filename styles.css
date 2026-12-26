@@ -500,6 +500,8 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 .s350-dong input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .s350-dong label:has(:checked){background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.18)}
 .s350-dong label:has(:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+.s350-dong~fieldset .s350-pb-ten{flex-wrap:nowrap}
+.s350-pb-ten strong span,.s350-pb-ten strong+span{white-space:nowrap}
 .s350-h3{font-size:1.2rem;margin:0 0 14px}
 .s350-bang+.s350-h3{margin-top:36px}
 .vs-bang-2 table.hours{min-width:0}
