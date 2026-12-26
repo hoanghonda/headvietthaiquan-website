@@ -482,3 +482,14 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
   .s350-nut .btn{flex:1 1 auto;text-align:center}
 }
 @media(prefers-reduced-motion:reduce){.s350-anh img{transition:none}}
+
+/* Trang Vision: dung chung khoi s350-*, them luoi 3 cot va bang thong so */
+.s350-bang-3{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 20px}
+.vs-bang{overflow-x:auto}
+.vs-bang table.hours{min-width:680px;background:#fff;font-variant-numeric:tabular-nums}
+.vs-bang thead td{border:0;background:var(--bg-soft)}
+.vs-tien-ich{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;margin-top:24px}
+@media(max-width:860px){
+  .s350-bang-3{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+  .vs-tien-ich{grid-template-columns:minmax(0,1fr)}
+}
