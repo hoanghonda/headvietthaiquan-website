@@ -469,6 +469,7 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 .s350-bang .gia{color:var(--red);font-weight:700;font-variant-numeric:tabular-nums}
 .s350-pb-ten del,.s350-bang .gia del{color:var(--gray);font-weight:500}
 .s350-pb-ten.km,.vs-bang .km{color:var(--red)}
+.s350-km-dk{font-size:.84rem;color:var(--gray);margin:2px 0 10px}
 .s350-bang a{margin-top:6px;padding:6px 0;color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .s350-bang a:hover{color:var(--red)}
 .s350-euro{position:relative;width:min(1400px,100% - 40px);margin:0 auto;border-radius:var(--radius);overflow:hidden}
