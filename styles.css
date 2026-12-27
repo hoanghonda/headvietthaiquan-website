@@ -169,6 +169,7 @@ a.product:hover{box-shadow:0 6px 24px rgba(0,0,0,.10);transform:translateY(-2px)
 .product .info{padding:16px}
 .product .info h3{font-size:1rem;margin-bottom:4px}
 .product .info .price{color:var(--red);font-weight:800;font-size:.95rem}
+.product .info .price del{color:var(--gray);font-weight:500;margin-right:4px}
 .product .info .cat{color:var(--gray);font-size:.8rem;text-transform:uppercase;letter-spacing:.5px}
 /* Nut "Xe moi nhat" goc the san pham, bam vao mo bai gioi thieu */
 .tag-moi{position:absolute;top:10px;left:10px;z-index:1;background:var(--red);color:#fff;font-weight:700;font-size:.62rem;letter-spacing:.2px;padding:4px 9px;border-radius:999px;box-shadow:0 2px 8px rgba(204,0,0,.3)}
