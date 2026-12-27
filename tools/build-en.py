@@ -240,6 +240,14 @@ LANDING_DIEN = [
 # ---- Bảng dịch riêng từng trang ----
 PER_PAGE = {
 "index.html": [
+    ('<meta property="og:title" content="HEAD Việt Thái Quân – Đại lý xe máy Honda ủy nhiệm TP.HCM">',
+     '<meta property="og:title" content="HEAD Viet Thai Quan – Authorised Honda Motorcycle Dealer in Ho Chi Minh City">'),
+    ('<meta property="og:description" content="Đại lý Honda ủy nhiệm tại 53 QL1K, phường Đông Hòa và 111 Nguyễn Duy Trinh, phường Bình Trưng, TP.HCM. Mua xe trả góp, bảo dưỡng và phụ tùng chính hãng.">',
+     '<meta property="og:description" content="Authorised Honda dealer (HEAD) at 53 National Route 1K, Dong Hoa Ward and 111 Nguyen Duy Trinh, Binh Trung Ward, Ho Chi Minh City. New Honda motorcycles, financing, servicing and genuine parts. English-speaking staff.">'),
+    ('<meta property="og:url" content="https://headvietthaiquan.vn/">',
+     '<meta property="og:url" content="https://headvietthaiquan.vn/en/">'),
+    ('<meta property="og:locale" content="vi_VN">',
+     '<meta property="og:locale" content="en_US">'),
     ('<title>HEAD Việt Thái Quân – Đại lý xe máy Honda ủy nhiệm TP.HCM</title>', '<title>HEAD Viet Thai Quan – Authorised Honda Motorcycle Dealer in Ho Chi Minh City</title>'),
     ('<meta name="description" content="Đại lý Honda ủy nhiệm tại 53 QL1K, phường Đông Hòa và 111 Nguyễn Duy Trinh, phường Bình Trưng, TP.HCM. Mua xe trả góp, bảo dưỡng và phụ tùng chính hãng.">',
      '<meta name="description" content="Authorised Honda dealer (HEAD) at 53 National Route 1K, Dong Hoa Ward and 111 Nguyen Duy Trinh, Binh Trung Ward, Ho Chi Minh City. New Honda motorcycles, financing, servicing and genuine parts. English-speaking staff.">'),
