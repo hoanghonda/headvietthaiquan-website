@@ -67,6 +67,7 @@ STATIC_PAGES = [
     ("/en/honda-icon-e/", "2026-10-20", "0.6"),
     ("/en/honda-cuv-e/", "2026-12-26", "0.6"),
     ("/en/honda-uc3/", "2026-12-26", "0.6"),
+    ("/en/buy-honda-motorcycle-vietnam-foreigner/", "2026-12-28", "0.7"),
     ("/en/pre-owned-honda-motorcycles/", "2026-12-27", "0.6"),
     ("/en/honda-motorcycles/", "2026-12-27", "0.6"),
     ("/en/honda-sh350i-2027/", "2026-12-27", "0.6"),
