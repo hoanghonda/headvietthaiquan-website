@@ -259,7 +259,6 @@ PER_PAGE = {
     ('{"@type": "MotorcycleDealer", "name": "HEAD Việt Thái Quân 2", "url": "https://headvietthaiquan.vn/head-viet-thai-quan-2/"}', '{"@type": "MotorcycleDealer", "name": "HEAD Viet Thai Quan 2", "url": "https://headvietthaiquan.vn/en/head-viet-thai-quan-2/"}'),
     ('<span>Phục vụ bà con từ 2004</span>', '<span>Serving the community since 2004</span>'),
     ('alt="Khuyến mãi Tết cùng Honda – Rinh lộc bao la, từ 01/12/2026 đến 05/02/2027"', 'alt="Tết cùng Honda – Rinh lộc bao la promotion, 1 Dec 2026 – 5 Feb 2027"'),
-    ('alt="Bảng quà tặng Tết cùng Honda – Rinh lộc bao la theo từng dòng xe"', 'alt="Tết cùng Honda – Rinh lộc bao la gift table by model"'),
     ('<h2 class="sec">Vì sao chọn HEAD Việt Thái Quân?</h2>', '<h2 class="sec">Why choose HEAD Viet Thai Quan?</h2>'),
     ('<p class="sec-sub">Hàng nghìn khách hàng đã chọn và nhận xe tại cửa hàng — cảm ơn quý khách đã tin tưởng HEAD Việt Thái Quân.</p>',
      '<p class="sec-sub">Thousands of customers have chosen and collected their bikes at our stores — thank you for trusting HEAD Viet Thai Quan.</p>'),
@@ -793,12 +792,23 @@ ALLOWED_VI = ["Tết cùng Honda – Rinh lộc bao la", "Công ty TNHH Việt T
               "Đăng ký tư vấn", "Xe quan tâm: ", "Họ và tên: ", "Số điện thoại: ", "Phiên bản & màu: ", "Hình thức mua: ", "Chi nhánh: ", "Ghi chú: ", "(không có)"]
 
 
+THE_HUONG_DAN = ('<a class="km-guide" href="/en/buy-honda-motorcycle-vietnam-foreigner/">'
+                 '<img src="/andy-tran-mr-bruno-honda-vario.jpg" alt="Andy Tran and Mr. Bruno with a Honda Vario at the HEAD Viet Thai Quan showroom" width="1080" height="1375" decoding="async">'
+                 '<span class="km-guide-tx"><small>Guide for foreigners</small>'
+                 '<strong>How to buy a Honda motorcycle in Vietnam as a foreigner</strong>'
+                 '<span>Residence card, licence, fees and paperwork, explained in plain English by Andy Tran.</span>'
+                 '<span class="km-guide-btn">Read the guide →</span></span></a>')
+
 def build(vi_file):
     src = (ROOT / vi_file).read_text(encoding="utf-8")
     # Bỏ nhãn tiếng Anh dành cho bản Google dịch (span vi-only / en-only không dấu nháy) trước khi dịch
     src = re.sub(r"<span class=vi-only>(.*?)</span><span class=en-only translate=no>.*?</span>", r"\1", src, flags=re.S)
     out = src
     errors = []
+    # Trang chủ tiếng Anh: thay poster bảng quà tặng (ảnh chữ tiếng Việt) bằng thẻ dẫn tới bài hướng dẫn cho người nước ngoài
+    if vi_file == "index.html":
+        out, n = re.subn(r'<a href="/khuyen-mai/"><img src="/khuyen-mai-tet-cung-honda-card-2\.jpg".*?</a>', lambda m: THE_HUONG_DAN, out, flags=re.S)
+        if n != 1: errors.append("không tìm thấy poster thứ hai ở trang chủ để thay bằng thẻ hướng dẫn")
     # Footer chung: thay nguyên khối bằng bản tiếng Anh (nguồn: tools/footer.html / footer-en.html)
     if FOOTER_VI not in out:
         errors.append("footer khác tools/footer.html – chạy python3 tools/build-footer.py trước")
