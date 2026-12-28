@@ -239,7 +239,7 @@ CAU = {
     "Tiêu chuẩn khí thải Euro 4": "Euro 4 emissions standard",
     "Phiên bản &amp; màu</label>": "Edition &amp; colour</label>",
     "<option>Trả thẳng</option>": "<option>Pay in full</option>",
-    "<strong>Xe điện</strong>": "<strong>Electric scooters</strong>",
+    '<strong><span class="vi-only">Xe điện</span><span class="en-only notranslate" translate="no">EV-Bike</span></strong>': "<strong>Electric scooters</strong>",
     '<span class="cat">Underbone motorcycles</span>': '<span class="cat">Underbone</span>',
     '<a href="/xe-may/" class="active">Xe máy</a>': '<a href="/xe-may/" class="active">Motorcycles</a>',
     '"name": "Trang chủ", "item": "https://headvietthaiquan.vn/"': '"name": "Home", "item": "https://headvietthaiquan.vn/en/"',
