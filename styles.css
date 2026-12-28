@@ -560,3 +560,8 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 @keyframes cuv-quet{from{transform:scaleX(0)}}
 @keyframes cuv-toa{50%{opacity:.35}}
 @media(prefers-reduced-motion:reduce){.cuv-den *{animation:none!important}}
+
+/* Nhãn menu khi xem qua Google Translate (html.translated-ltr): thay "Xe điện" (bị dịch thành "Tram") bằng "EV-Bike" */
+.en-only{display:none}
+html.translated-ltr .vi-only{display:none}
+html.translated-ltr .en-only{display:inline}
