@@ -240,7 +240,7 @@ video.hero-poster{height:auto;aspect-ratio:16/9;background:#000}
 .bai-viet .noi-dung h2{font-size:1.12rem;margin:22px 0 8px}
 .bai-viet .noi-dung h2:first-child{margin-top:0}
 .bai-viet .noi-dung p{margin-bottom:12px;font-size:.97rem;line-height:1.75}
-.bai-viet .noi-dung ul{margin:0 0 14px 20px;font-size:.96rem;color:var(--gray)}
+.bai-viet .noi-dung ul,.bai-viet .noi-dung ol{margin:0 0 14px 20px;font-size:.96rem;color:var(--gray)}
 .bai-viet .noi-dung li{margin-bottom:6px}
 .the-media{position:sticky;top:84px;padding:0;overflow:hidden}
 .the-media video,.the-media img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:#111}
