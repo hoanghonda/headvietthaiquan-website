@@ -138,7 +138,7 @@ NUT = {
     "sang số nhẹ, tránh khóa bánh khi về số gấp.": "lighter gear changes and no rear-wheel lock on hard downshifts.",
     "tìm xe và mở khóa từ xa, có trên cả ba phiên bản.": "find your bike and unlock it remotely, on all three editions.",
     # Trang danh sách xe
-    "Xe tay ga": "Scooters", "Xe số": "Underbone motorcycles", "Xe côn tay": "Manual-clutch motorcycles",
+    "Xe tay ga": "Scooters", "Xe số": "Manual motorbikes", "Xe côn tay": "Manual-clutch motorcycles",
     "Tay ga": "Scooter", "Côn tay": "Manual clutch", "Xe mới": "New", "Xe mới nhất": "Newest",
     "Mua xe tại đâu?": "Where to buy", "Xem chi nhánh": "See this store", "Xem khuyến mãi tháng này": "See this month's promotions",
     "Điện thoại:": "Phone:", "HEAD Việt Thái Quân 1": "HEAD Viet Thai Quan 1", "HEAD Việt Thái Quân 2": "HEAD Viet Thai Quan 2",
@@ -160,15 +160,15 @@ CAU = {
     "Chọn màu để xem xe theo từng phiên bản nha bà con.": "Choose a colour to see each edition.",
     "Mẫu SH mới nhất, đạt chuẩn khí thải Euro 4.": "The newest SH, meeting the Euro 4 emissions standard.",
     "Xe tay ga thể thao, máy 160cc hoặc 125cc.": "A sporty scooter with a 160cc or 125cc engine.",
-    "Xe số 125cc lịch lãm, chỉ tốn 1,47 lít xăng cho 100 km.": "An elegant 125cc underbone that uses just 1.47 L/100 km.",
+    "Xe số 125cc lịch lãm, chỉ tốn 1,47 lít xăng cho 100 km.": "An elegant 125cc manual motorbike that uses just 1.47 L/100 km.",
     "Xe tay ga 125cc cốp rộng trên 37 lít.": "A 125cc scooter with over 37 litres of under-seat storage.",
     "Đạt chuẩn khí thải Euro 4, màn hình màu TFT 4,2 inch.": "Euro 4 emissions standard and a 4.2-inch colour TFT display.",
     "Dáng cổ điển, đạt chuẩn khí thải Euro 4.": "Classic styling, meeting the Euro 4 emissions standard.",
     "Dáng thể thao đường phố, đạt chuẩn khí thải Euro 4.": "Sporty street styling, meeting the Euro 4 emissions standard.",
     "Đạt chuẩn khí thải Euro 4.": "Meets the Euro 4 emissions standard.",
     "Xe tay ga 110cc nhỏ gọn, tiết kiệm xăng.": "A compact, fuel-efficient 110cc scooter.",
-    "Xe số 110cc bền bỉ, giá mềm nhất trong các dòng xe số.": "A durable 110cc underbone, the most affordable in the range.",
-    "Xe số 110cc phun xăng điện tử, dáng thể thao.": "A sporty 110cc underbone with fuel injection.",
+    "Xe số 110cc bền bỉ, giá mềm nhất trong các dòng xe số.": "A durable 110cc manual motorbike, the most affordable in the range.",
+    "Xe số 110cc phun xăng điện tử, dáng thể thao.": "A sporty 110cc manual motorbike with fuel injection.",
     "Xe côn tay 150cc, 6 cấp số, dáng siêu mô tô.": "A 150cc, 6-speed manual-clutch bike with supersport styling.",
     # Câu dưới mục so sánh màu
     "Gọi trước để cửa hàng báo màu đang có và thời gian nhận xe.": "Call ahead and we will tell you which colours are in stock and when you can collect.",
@@ -234,13 +234,13 @@ CAU = {
     "<span>Giá xe cập nhật tại cửa hàng – gọi để nhận báo giá lăn bánh</span>": "<span>Prices updated in store – call for an on-the-road quote</span>",
     "– Giá, màu sắc &amp; trả góp | Việt Thái Quân</title>": "– Price, Colours &amp; Instalments | Viet Thai Quan</title>",
     '"name": "Xe máy"': '"name": "Motorcycles"',
-    '"category": "Xe tay ga"': '"category": "Scooter"', '"category": "Xe số"': '"category": "Underbone motorcycle"',
+    '"category": "Xe tay ga"': '"category": "Scooter"', '"category": "Xe số"': '"category": "Manual motorbike"',
     '"category": "Xe côn tay"': '"category": "Manual-clutch motorcycle"',
     "Tiêu chuẩn khí thải Euro 4": "Euro 4 emissions standard",
     "Phiên bản &amp; màu</label>": "Edition &amp; colour</label>",
     "<option>Trả thẳng</option>": "<option>Pay in full</option>",
     '<strong><span class="vi-only">Xe điện</span><span class="en-only notranslate" translate="no">EV-Bike</span></strong>': "<strong>Electric scooters</strong>",
-    '<span class="cat">Underbone motorcycles</span>': '<span class="cat">Underbone</span>',
+    '<span class="cat">Manual motorbikes</span>': '<span class="cat">Manual motorbike</span>',
     '<a href="/xe-may/" class="active">Xe máy</a>': '<a href="/xe-may/" class="active">Motorcycles</a>',
     '"name": "Trang chủ", "item": "https://headvietthaiquan.vn/"': '"name": "Home", "item": "https://headvietthaiquan.vn/en/"',
     "Bốn phiên bản với tám lựa chọn màu.": "Four editions and eight colour choices.",
@@ -252,7 +252,7 @@ CAU = {
     "<span>Honda SH 350i 2027 mới nhất –": "<span>The newest Honda SH 350i 2027 –",
 }
 
-LOAI = {"tay ga": "scooter", "số": "underbone motorcycle", "côn tay": "manual-clutch motorcycle"}
+LOAI = {"tay ga": "scooter", "số": "manual motorbike", "côn tay": "manual-clutch motorcycle"}
 
 
 def so(s):
