@@ -795,6 +795,8 @@ ALLOWED_VI = ["Tết cùng Honda – Rinh lộc bao la", "Công ty TNHH Việt T
 
 def build(vi_file):
     src = (ROOT / vi_file).read_text(encoding="utf-8")
+    # Bỏ nhãn tiếng Anh dành cho bản Google dịch (span vi-only / en-only không dấu nháy) trước khi dịch
+    src = re.sub(r"<span class=vi-only>(.*?)</span><span class=en-only translate=no>.*?</span>", r"\1", src, flags=re.S)
     out = src
     errors = []
     # Footer chung: thay nguyên khối bằng bản tiếng Anh (nguồn: tools/footer.html / footer-en.html)
