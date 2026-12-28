@@ -138,8 +138,8 @@ NUT = {
     "sang số nhẹ, tránh khóa bánh khi về số gấp.": "lighter gear changes and no rear-wheel lock on hard downshifts.",
     "tìm xe và mở khóa từ xa, có trên cả ba phiên bản.": "find your bike and unlock it remotely, on all three editions.",
     # Trang danh sách xe
-    "Xe tay ga": "Scooters", "Xe số": "Manual motorbikes", "Xe côn tay": "Manual-clutch motorcycles",
-    "Tay ga": "Scooter", "Côn tay": "Manual clutch", "Xe mới": "New", "Xe mới nhất": "Newest",
+    "Xe tay ga": "Scooters", "Xe số": "Manual motorbikes", "Xe côn tay": "Clutch motorcycles",
+    "Tay ga": "Scooter", "Côn tay": "Clutch motorcycle", "Xe mới": "New", "Xe mới nhất": "Newest",
     "Mua xe tại đâu?": "Where to buy", "Xem chi nhánh": "See this store", "Xem khuyến mãi tháng này": "See this month's promotions",
     "Điện thoại:": "Phone:", "HEAD Việt Thái Quân 1": "HEAD Viet Thai Quan 1", "HEAD Việt Thái Quân 2": "HEAD Viet Thai Quan 2",
     "Bảng giá xe máy Honda tại HEAD Việt Thái Quân": "Honda motorcycle prices at HEAD Viet Thai Quan",
@@ -169,7 +169,7 @@ CAU = {
     "Xe tay ga 110cc nhỏ gọn, tiết kiệm xăng.": "A compact, fuel-efficient 110cc scooter.",
     "Xe số 110cc bền bỉ, giá mềm nhất trong các dòng xe số.": "A durable 110cc manual motorbike, the most affordable in the range.",
     "Xe số 110cc phun xăng điện tử, dáng thể thao.": "A sporty 110cc manual motorbike with fuel injection.",
-    "Xe côn tay 150cc, 6 cấp số, dáng siêu mô tô.": "A 150cc, 6-speed manual-clutch bike with supersport styling.",
+    "Xe côn tay 150cc, 6 cấp số, dáng siêu mô tô.": "A 150cc, 6-speed clutch motorcycle with supersport styling.",
     # Câu dưới mục so sánh màu
     "Gọi trước để cửa hàng báo màu đang có và thời gian nhận xe.": "Call ahead and we will tell you which colours are in stock and when you can collect.",
     "Air Blade 125 có thêm hai bản giới hạn Marvel Spider-Man và Marvel Venom.": "The Air Blade 125 also comes in two limited editions, Marvel Spider-Man and Marvel Venom.",
@@ -235,7 +235,7 @@ CAU = {
     "– Giá, màu sắc &amp; trả góp | Việt Thái Quân</title>": "– Price, Colours &amp; Instalments | Viet Thai Quan</title>",
     '"name": "Xe máy"': '"name": "Motorcycles"',
     '"category": "Xe tay ga"': '"category": "Scooter"', '"category": "Xe số"': '"category": "Manual motorbike"',
-    '"category": "Xe côn tay"': '"category": "Manual-clutch motorcycle"',
+    '"category": "Xe côn tay"': '"category": "Clutch motorcycle"',
     "Tiêu chuẩn khí thải Euro 4": "Euro 4 emissions standard",
     "Phiên bản &amp; màu</label>": "Edition &amp; colour</label>",
     "<option>Trả thẳng</option>": "<option>Pay in full</option>",
@@ -252,7 +252,7 @@ CAU = {
     "<span>Honda SH 350i 2027 mới nhất –": "<span>The newest Honda SH 350i 2027 –",
 }
 
-LOAI = {"tay ga": "scooter", "số": "manual motorbike", "côn tay": "manual-clutch motorcycle"}
+LOAI = {"tay ga": "scooter", "số": "manual motorbike", "côn tay": "clutch motorcycle"}
 
 
 def so(s):
