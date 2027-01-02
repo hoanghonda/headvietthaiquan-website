@@ -380,14 +380,14 @@ PER_PAGE = {
      '<title>Honda Electric Scooters in HCMC – ICON e: Price &amp; Battery Rental | HEAD Viet Thai Quan</title>'),
     ('<meta name="description" content="Xe máy điện Honda UC3, CUV e: và ICON e: tại HEAD Việt Thái Quân TP.HCM. Giá từ 19,49 triệu, đi 71–120 km mỗi lần sạc, thuê pin hoặc mua kèm pin.">',
      '<meta name="description" content="Genuine Honda electric scooters at HEAD Viet Thai Quan, Ho Chi Minh City: ICON e: from VND 19.49M, battery rental VND 250k/month, up to 71 km per charge. In stock now, English-speaking staff.">'),
-    ('<span>Mua xe điện ICON e: tặng ngay 2 triệu đồng tiền mặt – đến 31/12/2026</span>',
-     '<span>Buy an ICON e: electric scooter and get VND 2 million cash back – until 31/12/2026</span>'),
+    ('<span>Mua xe điện ICON e: tặng ngay 2 triệu đồng tiền mặt – đến 31/3/2027</span>',
+     '<span>Buy an ICON e: electric scooter and get VND 2 million cash back – until 31/3/2027</span>'),
     ('<a href="/xe-dien/" class="active"><span class="vi-only"><span class="vi-only">Xe điện</span><span class="en-only notranslate" translate="no">EV-Bike</span></span><span class="en-only notranslate" translate="no">EV-Bike</span></a>', '<a href="/en/honda-electric-scooters/" class="active">EV-Bike</a>'),
     ('<div class="hero hero-ev">\n  <div class="container">', '<div class="hero hero-ev">\n  <div class="container hero-split">'),
     ('<p style="font-size:.9rem;opacity:.9;margin-bottom:8px"><a href="/">Trang chủ</a> › Xe điện</p>',
      '<p style="font-size:.9rem;opacity:.9;margin-bottom:8px"><a href="/en/">Home</a> › Electric scooters</p>'),
     ('<h1>Xe máy điện Honda tại HEAD Việt Thái Quân</h1>', '<h1>The ICON e: – Honda\'s first licence-free electric moped</h1>\n'
-     '    <p class="hero-price">From <strong>VND 19,490,000</strong> <span class="hero-offer">🎁 VND 2M cash back until 31/12</span></p>\n'
+     '    <p class="hero-price">From <strong>VND 19,490,000</strong> <span class="hero-offer">🎁 VND 2M cash back until 31/3/2027</span></p>\n'
      '    <figure class="hero-bike"><img src="/icon-e.jpg" alt="Honda ICON e: electric moped in green" width="1000" height="750"></figure>'),
     ('<p>Xe điện Honda chính hãng: êm, không xăng, sạc tại nhà. Thuê pin hoặc mua pin kèm xe, bảo dưỡng chính hãng ngay tại cửa hàng ở phường Đông Hòa và phường Bình Trưng, TP.HCM.</p>',
      '<ul class="hero-feats">'
@@ -433,7 +433,7 @@ PER_PAGE = {
     ('<span class="price">19,89 triệu</span>', '<span class="price">VND 19,890,000</span>'),
     ('<span class="price">19,69 triệu</span>', '<span class="price">VND 19,690,000</span>'),
     ('<span class="price">19,49 triệu</span>', '<span class="price">VND 19,490,000</span>'),
-    ('<span class="voucher voucher-ev">Tặng 2 triệu tiền mặt đến 31/12</span>', ''),
+    ('<span class="voucher voucher-ev">Tặng 2 triệu tiền mặt đến 31/3/2027</span>', ''),
     ('alt="Honda ICON e: phiên bản Thể thao màu xanh - xe máy điện tại HEAD Việt Thái Quân"', 'alt="Honda ICON e: Sport edition in green - electric scooter at HEAD Viet Thai Quan"'),
     ('alt="Honda ICON e: phiên bản Thể thao màu xám - xe máy điện tại HEAD Việt Thái Quân"', 'alt="Honda ICON e: Sport edition in grey - electric scooter at HEAD Viet Thai Quan"'),
     ('alt="Honda ICON e: phiên bản Cao cấp màu trắng xám - xe máy điện tại HEAD Việt Thái Quân"', 'alt="Honda ICON e: Deluxe edition in white and grey - electric scooter at HEAD Viet Thai Quan"'),
