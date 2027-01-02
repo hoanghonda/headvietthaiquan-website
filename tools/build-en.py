@@ -68,10 +68,7 @@ COMMON = [
     ('<a href="/xe-da-qua-su-dung/"><span class="vi-only">Xe cũ</span><span class="en-only notranslate" translate="no">Pre-owned</span></a>', '<a href="/en/pre-owned-honda-motorcycles/">Pre-owned</a>'),
     ('<a href="/dich-vu/">Dịch vụ</a>', '<a href="%s">Services</a>' % GT.format(path="/dich-vu/")),
     ('<a href="/khuyen-mai/">Khuyến mãi</a>', '<a href="%s">Promotions</a>' % GT.format(path="/khuyen-mai/")),
-    ('<a href="/head-viet-thai-quan-1/" class="active">CN Bình Dương cũ</a>', '<a href="/en/head-viet-thai-quan-1/" class="active">Binh Duong Branch</a>'),
-    ('<a href="/head-viet-thai-quan-1/">CN Bình Dương cũ</a>', '<a href="/en/head-viet-thai-quan-1/">Binh Duong Branch</a>'),
-    ('<a href="/head-viet-thai-quan-2/" class="active">CN Quận 2 cũ</a>', '<a href="/en/head-viet-thai-quan-2/" class="active">District 2 Branch</a>'),
-    ('<a href="/head-viet-thai-quan-2/">CN Quận 2 cũ</a>', '<a href="/en/head-viet-thai-quan-2/">District 2 Branch</a>'),
+    ('<a href="/ve-chung-toi/">Về chúng tôi</a>', '<a href="%s">About us</a>' % GT.format(path="/ve-chung-toi/")),
     ('<a href="/tin-tuc/">Tin tức</a>', '<a href="%s">News</a>' % GT.format(path="/tin-tuc/")),
     # Footer
     ('<h4>Liên kết</h4>', '<h4>Links</h4>'),
