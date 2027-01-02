@@ -436,6 +436,22 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 /* Xe cu: the xe (trang danh sach) + 3 tieu chi + landing page tung xe */
 .xcu-gia{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;white-space:nowrap}
 .xcu-gia s{font-size:.55em;font-weight:600;color:var(--gray)}
+.xcu-bd{margin-top:14px;padding:12px 14px 8px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-soft)}
+.xcu-bd figcaption{font-size:.8rem;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:.04em}
+.xcu-bd svg{display:block;width:100%;height:auto;max-width:440px;margin-top:4px}
+.xcu-bd path{fill:none;stroke-width:3;stroke-linecap:round}
+.xcu-bd .xcu-bd-nen{fill:rgba(204,0,0,.07);stroke:none}
+.xcu-bd-truc{stroke:var(--line);stroke-width:1.5}
+.xcu-bd-cu{stroke:#9a9a9a}
+.xcu-bd-giam{stroke:var(--red);stroke-dasharray:1 7}
+.xcu-bd-moi{stroke:var(--red)}
+.xcu-bd-cham-cu{fill:#fff;stroke:#9a9a9a;stroke-width:3}
+.xcu-bd-cham-moi{fill:var(--red);stroke:#fff;stroke-width:2.5}
+.xcu-bd text{font-family:inherit;font-size:13px;fill:var(--gray)}
+.xcu-bd .xcu-bd-gia-cu{font-weight:700;text-decoration:line-through}
+.xcu-bd .xcu-bd-gia-moi{font-size:17px;font-weight:800;fill:var(--red)}
+.xcu-bd .xcu-bd-muc{font-size:12px;font-weight:700;fill:var(--red)}
+.xcu-bd .xcu-bd-ngay{font-size:12px}
 .xcu-luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}
 .xcu-the{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;transition:box-shadow .2s,transform .2s}
 .xcu-the:hover{box-shadow:0 10px 28px rgba(0,0,0,.1);transform:translateY(-2px)}
