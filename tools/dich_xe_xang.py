@@ -227,6 +227,8 @@ CAU = {
     "Honda SH 350i 2027 màu Xám Đen tại HEAD Việt Thái Quân": "Honda SH 350i 2027 in Grey/Black at HEAD Viet Thai Quan",
     "Honda Super Cub 125 2026 màu xám đen tại HEAD Việt Thái Quân": "Honda Super Cub 125 2026 in grey/black at HEAD Viet Thai Quan",
     'Phiên bản Tiêu Chuẩn - <span>phanh CBS</span>': 'Standard edition - <span>CBS brakes</span>',
+    'Phiên bản Cao Cấp - <span>phanh CBS</span>': 'Premium edition - <span>CBS brakes</span>',
+    'Phiên bản Đặc Biệt - <span>phanh CBS</span>': 'Special edition - <span>CBS brakes</span>',
     "Phiên bản Tiêu Chuẩn - phanh CBS": "Standard edition - CBS brakes",
     "Tiêu Chuẩn - phanh CBS": "Standard - CBS brakes",
     "– hỗ trợ trả góp lãi suất ưu đãi</span>": "– low-interest instalments available</span>",

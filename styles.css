@@ -505,7 +505,7 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 .s350-dong input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .s350-dong label:has(:checked){background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.18)}
 .s350-dong label:has(:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
-.s350-dong~fieldset .s350-pb-ten{flex-wrap:nowrap}
+.s350-dong~fieldset .s350-pb-ten,.s350-pb-ten:has(strong span){flex-wrap:nowrap}
 .s350-pb-ten strong span,.s350-pb-ten strong+span{white-space:nowrap}
 .s350-the{display:inline-block;margin-left:2px;padding:2px 7px;border-radius:5px;background:var(--ink);color:#fff;font-size:.66rem;font-style:normal;font-weight:700;letter-spacing:.08em;line-height:1.4;vertical-align:.15em;white-space:nowrap}
 .s350-h3{font-size:1.2rem;margin:0 0 14px}
