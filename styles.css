@@ -462,6 +462,12 @@ footer.site .copy{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255
 .xcu-the-tt h2{font-size:1.15rem;line-height:1.3}
 .xcu-the-tt h2 a::after{content:"";position:absolute;inset:0}
 .xcu-the-tt .xcu-gia{justify-content:center;font-size:1.35rem;margin-top:4px}
+.xcu-the .xcu-xh{margin-top:12px;padding:10px 12px 8px;gap:2px 8px;text-align:left}
+.xcu-the .xcu-xh figcaption{gap:6px;font-size:.8rem}
+.xcu-the .xcu-xh-ico{width:18px;height:18px}
+.xcu-the .xcu-xh-so strong{display:none}
+.xcu-the .xcu-xh-so span{font-size:.8rem;font-weight:700;color:#0a8a5f}
+.xcu-the .xcu-xh-moc{font-size:.75rem}
 .xcu-the .xcu-tc{margin:0;padding:12px 16px;gap:6px;border-radius:0}
 .xcu-the .xcu-tc li{align-items:center;gap:10px;font-size:.88rem}
 .xcu-the .xcu-tick{width:18px;height:18px;margin-top:0}
